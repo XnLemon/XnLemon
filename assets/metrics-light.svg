@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="198" viewBox="0 0 740 198" role="img" aria-label="Tsukuyomi 2026 Orbit — 711 commits, 432 pull requests, 90 PR reviews, 40 upstream merged PRs">
+  <style>
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes pulseSoft { 0%, 100% { opacity: 0.14; } 50% { opacity: 0.34; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes floatSoft { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+    .spin-orbit { transform-origin: 48px 84px; animation: spinSlow 42s linear infinite; }
+    .moon-halo { animation: pulseSoft 5.2s ease-in-out infinite; }
+    .star-a { animation: twinkle 3.6s ease-in-out infinite; }
+    .star-b { animation: twinkle 4.8s ease-in-out 1.4s infinite; }
+    .star-c { animation: twinkle 5.6s ease-in-out 2.6s infinite; }
+    .float-y { animation: floatSoft 6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .spin-orbit, .moon-halo, .star-a, .star-b, .star-c, .float-y { animation: none !important; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="thread-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d63649" stop-opacity="0.1"/>
+      <stop offset="14%" stop-color="#d63649" stop-opacity="0.95"/>
+      <stop offset="86%" stop-color="#d63649" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#d63649" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="orbit-grad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#258f84" stop-opacity="0.08"/>
+      <stop offset="50%" stop-color="#c98a1e" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#258f84" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="bamboo-grad-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#258f84" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="#258f84" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#258f84" stop-opacity="0.35"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M 10 26 L 10 12 L 24 12" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
+  <path d="M 730 26 L 730 12 L 716 12" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
+  <path d="M 10 172 L 10 186 L 24 186" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
+  <path d="M 730 172 L 730 186 L 716 186" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
+
+  <text x="36" y="25" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="#7a828c">TSUKUYOMI · 2026</text>
+  <text x="704" y="25" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#7a828c">☾ ORBITAL LOG</text>
+
+  <g class="float-y">
+    <circle class="moon-halo" cx="370" cy="36" r="20" fill="#f3cf7a"/>
+    <circle cx="370" cy="36" r="10.8" fill="#c98a1e" fill-opacity="0.94"/>
+    <circle cx="364.3" cy="33.4" r="9.4" fill="#ffffff"/>
+    <path class="star-a" d="M 393 22 L 394.6 25.4 L 398 27 L 394.6 28.6 L 393 32 L 391.4 28.6 L 388 27 L 391.4 25.4 Z" fill="#c98a1e"/>
+    <circle class="star-b" cx="342" cy="29" r="1.5" fill="#258f84"/>
+    <circle class="star-c" cx="401" cy="42" r="1.3" fill="#d63649"/>
+  </g>
+  <g>
+<g opacity="0.42">
+<path d="M 14.3 176.0 Q 13.4 159.4 12.1 142.8 L 15.3 142.8 Q 16.3 159.4 17.7 176.0 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 10.2 142.9 Q 13.7 144.1 17.2 142.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 10.5 141.2 Q 13.7 142.3 16.8 141.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 12.1 141.2 Q 11.3 126.0 10.0 110.8 L 13.0 110.8 Q 14.0 126.0 15.3 141.2 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 8.2 110.9 Q 11.5 112.1 14.9 110.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 8.5 109.2 Q 11.5 110.3 14.5 109.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 10.0 109.2 Q 9.3 96.0 8.2 82.8 L 11.0 82.8 Q 11.8 96.0 13.0 109.2 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 6.4 82.9 Q 9.6 84.1 12.8 82.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 6.7 81.2 Q 9.6 82.3 12.5 81.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 8.2 81.2 Q 7.6 70.0 6.7 58.8 L 9.3 58.8 Q 10.0 70.0 11.0 81.2 Z" fill="url(#bamboo-grad-light)"/>
+</g>
+<g opacity="0.85">
+<path d="M 23.2 174.0 Q 23.1 155.4 22.3 136.8 L 27.5 136.8 Q 27.8 155.4 28.8 174.0 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 19.9 136.9 Q 24.9 138.1 29.9 136.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 20.4 135.2 Q 24.9 136.3 29.4 135.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 22.3 135.2 Q 22.2 118.0 21.4 100.8 L 26.3 100.8 Q 26.6 118.0 27.5 135.2 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 19.1 100.9 Q 23.9 102.1 28.6 100.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 19.6 99.2 Q 23.9 100.3 28.1 99.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 21.4 99.2 Q 21.3 83.0 20.6 66.8 L 25.2 66.8 Q 25.4 83.0 26.3 99.2 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 18.4 66.9 Q 22.9 68.1 27.4 66.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 18.8 65.2 Q 22.9 66.3 26.9 65.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 20.6 65.2 Q 20.5 51.0 19.9 36.8 L 24.1 36.8 Q 24.4 51.0 25.2 65.2 Z" fill="url(#bamboo-grad-light)"/>
+</g>
+    <path d="M 24.9 66.0 Q 34.9 60.0 42.9 55.0" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7"/>
+    <path d="M 0 0 Q 9.1 -2.7 24.0 0 Q 9.1 2.7 0 0 Z" transform="translate(33.9 60.0) rotate(-34)" fill="#258f84" fill-opacity="0.78"/>
+    <path d="M 0 0 Q 10.6 -2.9 28.0 0 Q 10.6 2.9 0 0 Z" transform="translate(38.9 57.0) rotate(-12)" fill="#258f84" fill-opacity="0.88"/>
+    <path d="M 0 0 Q 8.4 -2.5 22.0 0 Q 8.4 2.5 0 0 Z" transform="translate(40.9 58.0) rotate(14)" fill="#258f84" fill-opacity="0.65"/>
+    <path d="M 25.9 100.0 Q 34.9 96.0 41.9 93.0" fill="none" stroke="#258f84" stroke-width="0.85" stroke-opacity="0.65"/>
+    <path d="M 0 0 Q 8.7 -2.6 23.0 0 Q 8.7 2.6 0 0 Z" transform="translate(35.9 95.0) rotate(-22)" fill="#258f84" fill-opacity="0.68"/>
+    <path d="M 0 0 Q 9.9 -2.8 26.0 0 Q 9.9 2.8 0 0 Z" transform="translate(39.9 94.0) rotate(6)" fill="#258f84" fill-opacity="0.78"/>
+    <path d="M 0 0 Q 7.2 -2.3 19.0 0 Q 7.2 2.3 0 0 Z" transform="translate(37.9 96.0) rotate(28)" fill="#258f84" fill-opacity="0.52"/>
+    <path d="M 0 0 Q 7.6 -2.4 20.0 0 Q 7.6 2.4 0 0 Z" transform="translate(22.9 135.0) rotate(-152)" fill="#258f84" fill-opacity="0.55"/>
+    <path d="M 0 0 Q 6.5 -2.1 17.0 0 Q 6.5 2.1 0 0 Z" transform="translate(22.9 136.0) rotate(164)" fill="#258f84" fill-opacity="0.42"/>
+  </g>
+  <g>
+<g opacity="0.42">
+<path d="M 722.3 176.0 Q 723.7 159.4 724.7 142.8 L 727.9 142.8 Q 726.6 159.4 725.7 176.0 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 722.8 142.9 Q 726.3 144.1 729.8 142.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 723.2 141.2 Q 726.3 142.3 729.5 141.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 724.7 141.2 Q 726.0 126.0 727.0 110.8 L 730.0 110.8 Q 728.7 126.0 727.9 141.2 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 725.1 110.9 Q 728.5 112.1 731.8 110.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 725.5 109.2 Q 728.5 110.3 731.5 109.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 727.0 109.2 Q 728.2 96.0 729.0 82.8 L 731.8 82.8 Q 730.7 96.0 730.0 109.2 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 727.2 82.9 Q 730.4 84.1 733.6 82.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 727.5 81.2 Q 730.4 82.3 733.3 81.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 729.0 81.2 Q 730.0 70.0 730.7 58.8 L 733.3 58.8 Q 732.4 70.0 731.8 81.2 Z" fill="url(#bamboo-grad-light)"/>
+</g>
+<g opacity="0.85">
+<path d="M 711.2 174.0 Q 712.2 155.4 712.5 136.8 L 717.7 136.8 Q 716.9 155.4 716.8 174.0 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 710.1 136.9 Q 715.1 138.1 720.1 136.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 710.6 135.2 Q 715.1 136.3 719.6 135.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 712.5 135.2 Q 713.4 118.0 713.7 100.8 L 718.6 100.8 Q 717.8 118.0 717.7 135.2 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 711.4 100.9 Q 716.1 102.1 720.9 100.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 711.9 99.2 Q 716.1 100.3 720.4 99.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 713.7 99.2 Q 714.6 83.0 714.8 66.8 L 719.4 66.8 Q 718.7 83.0 718.6 99.2 Z" fill="url(#bamboo-grad-light)"/>
+<path d="M 712.6 66.9 Q 717.1 68.1 721.6 66.9" fill="none" stroke="#258f84" stroke-width="1.25" stroke-linecap="round"/>
+<path d="M 713.1 65.2 Q 717.1 66.3 721.2 65.2" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>
+<path d="M 714.8 65.2 Q 715.6 51.0 715.9 36.8 L 720.1 36.8 Q 719.5 51.0 719.4 65.2 Z" fill="url(#bamboo-grad-light)"/>
+</g>
+    <path d="M 715.1 66.0 Q 705.1 60.0 697.1 55.0" fill="none" stroke="#258f84" stroke-width="0.9" stroke-opacity="0.7"/>
+    <path d="M 0 0 Q 9.1 -2.7 24.0 0 Q 9.1 2.7 0 0 Z" transform="translate(706.1 60.0) rotate(-146)" fill="#258f84" fill-opacity="0.78"/>
+    <path d="M 0 0 Q 10.6 -2.9 28.0 0 Q 10.6 2.9 0 0 Z" transform="translate(701.1 57.0) rotate(-168)" fill="#258f84" fill-opacity="0.88"/>
+    <path d="M 0 0 Q 8.4 -2.5 22.0 0 Q 8.4 2.5 0 0 Z" transform="translate(699.1 58.0) rotate(166)" fill="#258f84" fill-opacity="0.65"/>
+    <path d="M 714.1 100.0 Q 705.1 96.0 698.1 93.0" fill="none" stroke="#258f84" stroke-width="0.85" stroke-opacity="0.65"/>
+    <path d="M 0 0 Q 8.7 -2.6 23.0 0 Q 8.7 2.6 0 0 Z" transform="translate(704.1 95.0) rotate(-158)" fill="#258f84" fill-opacity="0.68"/>
+    <path d="M 0 0 Q 9.9 -2.8 26.0 0 Q 9.9 2.8 0 0 Z" transform="translate(700.1 94.0) rotate(174)" fill="#258f84" fill-opacity="0.78"/>
+    <path d="M 0 0 Q 7.2 -2.3 19.0 0 Q 7.2 2.3 0 0 Z" transform="translate(702.1 96.0) rotate(152)" fill="#258f84" fill-opacity="0.52"/>
+    <path d="M 0 0 Q 7.6 -2.4 20.0 0 Q 7.6 2.4 0 0 Z" transform="translate(717.1 135.0) rotate(-28)" fill="#258f84" fill-opacity="0.55"/>
+    <path d="M 0 0 Q 6.5 -2.1 17.0 0 Q 6.5 2.1 0 0 Z" transform="translate(717.1 136.0) rotate(16)" fill="#258f84" fill-opacity="0.42"/>
+  </g>
+  <g>
+    <circle class="star-b" cx="64" cy="54" r="1.4" fill="#c98a1e"/>
+    <circle class="star-c" cx="195" cy="58" r="1.2" fill="#258f84"/>
+    <circle class="star-a" cx="548" cy="56" r="1.3" fill="#c98a1e"/>
+    <circle class="star-b" cx="676" cy="50" r="1.4" fill="#d63649"/>
+  </g>
+
+  <path d="M 32 110 Q 370 28 708 110" fill="none" stroke="url(#orbit-grad-light)" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <path d="M 76 118 Q 370 50 664 118" fill="none" stroke="#cfc8bc" stroke-width="0.9" stroke-opacity="0.55"/>
+
+  <path id="red-thread-path" d="M 18 104 C 58 86, 78 98, 108 98 C 166 98, 220 76, 282 88 C 344 100, 396 110, 458 100 C 518 90, 574 84, 632 90 C 674 94, 698 86, 722 78" fill="none" stroke="url(#thread-light)" stroke-width="1.75" stroke-linecap="round"/>
+  <circle r="2.6" fill="#c98a1e" fill-opacity="0.9">
+    <animateMotion dur="9s" repeatCount="indefinite" path="M 18 104 C 58 86, 78 98, 108 98 C 166 98, 220 76, 282 88 C 344 100, 396 110, 458 100 C 518 90, 574 84, 632 90 C 674 94, 698 86, 722 78"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="9s" repeatCount="indefinite"/>
+  </circle>
+
+  <g>
+    <circle cx="108" cy="98" r="9" fill="#d63649" fill-opacity="0.14"/>
+    <circle cx="108" cy="98" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="108" y1="107" x2="108" y2="118" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="108" y="146" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">711</text>
+    <text x="108" y="166" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Commits</text>
+    <text x="108" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">12-month orbit</text>
+  </g>  <g>
+    <circle cx="282" cy="88" r="9" fill="#d63649" fill-opacity="0.14"/>
+    <circle cx="282" cy="88" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="282" y1="97" x2="282" y2="108" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="282" y="146" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">432</text>
+    <text x="282" y="166" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Pull Requests</text>
+    <text x="282" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">authored</text>
+  </g>  <g>
+    <circle cx="458" cy="100" r="9" fill="#d63649" fill-opacity="0.14"/>
+    <circle cx="458" cy="100" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="458" y1="109" x2="458" y2="120" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="458" y="146" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">90</text>
+    <text x="458" y="166" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">PR Reviews</text>
+    <text x="458" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">code reviews</text>
+  </g>  <g>
+    <circle cx="632" cy="90" r="9" fill="#d63649" fill-opacity="0.14"/>
+    <circle cx="632" cy="90" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="632" y1="99" x2="632" y2="110" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="632" y="146" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">40</text>
+    <text x="632" y="166" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Upstream Merged</text>
+    <text x="632" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">Apache · OB · tRPC</text>
+  </g>
+</svg>
