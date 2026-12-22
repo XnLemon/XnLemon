@@ -33,13 +33,11 @@
     </linearGradient>
   </defs>
 
-  <!-- Subtle Cyber-Wa HUD Corner Brackets -->
   <path d="M 10 26 L 10 12 L 24 12" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
   <path d="M 730 26 L 730 12 L 716 12" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
   <path d="M 10 172 L 10 186 L 24 186" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
   <path d="M 730 172 L 730 186 L 716 186" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
 
-  <!-- Eyebrow -->
   <text x="36" y="25" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="#7a828c">TSUKUYOMI · 2026</text>
   <text x="704" y="25" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#7a828c">☾ ORBITAL LOG</text>
 
@@ -130,11 +128,9 @@
     <circle class="star-b" cx="676" cy="50" r="1.4" fill="#d63649"/>
   </g>
 
-  <!-- Celestial Orbital Arcs -->
   <path d="M 32 110 Q 370 28 708 110" fill="none" stroke="url(#orbit-grad-light)" stroke-width="1.1" stroke-dasharray="4 4"/>
   <path d="M 76 118 Q 370 50 664 118" fill="none" stroke="#cfc8bc" stroke-width="0.9" stroke-opacity="0.55"/>
 
-  <!-- Signature Red Thread + Gliding Light Pulse -->
   <path id="red-thread-path" d="M 18 104 C 58 86, 78 98, 108 98 C 166 98, 220 76, 282 88 C 344 100, 396 110, 458 100 C 518 90, 574 84, 632 90 C 674 94, 698 86, 722 78" fill="none" stroke="url(#thread-light)" stroke-width="1.75" stroke-linecap="round"/>
   <circle r="2.6" fill="#c98a1e" fill-opacity="0.9">
     <animateMotion dur="9s" repeatCount="indefinite" path="M 18 104 C 58 86, 78 98, 108 98 C 166 98, 220 76, 282 88 C 344 100, 396 110, 458 100 C 518 90, 574 84, 632 90 C 674 94, 698 86, 722 78"/>
