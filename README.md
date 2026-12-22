@@ -1,96 +1,61 @@
-<div align="center">
-
-<img
-  align="right"
-  src="https://files.seeusercontent.com/2026/08/03/Di3v/B7EC5D461E351A480437647CED52670E.png"
-  width="110"
-/>
-
 <picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=FFFFFF&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B%2C+I'm+XnLemon+a.k.a+Nene7ko.&repeat=false"
-  />
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=1F2328&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B%2C+I'm+XnLemon+a.k.a+Nene7ko.&repeat=false"
-    alt="Hi, I'm XnLemon a.k.a Nene7ko."
-  />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/corner-tr-dark.webp">
+  <img align="right" width="250" src="assets/corner-tr-light.webp" alt="Top-right flower meadow illustration with a red ribbon">
 </picture>
 
-<img
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=F7768E&center=true&vCenter=true&width=520&lines=Backend+Developer;Smile+4Ever.+My+Lover+Sum7er."
-  alt="Backend Developer"
-/>
+## Hi, I'm XnLemon
 
-<p>Go / Java Backend · Microservices &amp; RPC · AI Agent Infrastructure</p>
+<sub>a.k.a. **Nene7ko** · Backend Engineer</sub>
 
-</div>
+<br/>
 
-<br clear="right"/>
+Building distributed backends, RPC frameworks, and AI Agent infrastructure in **Go** and **Java**. Active open-source contributor across the Apache Dubbo, OceanBase, and tRPC ecosystems.
 
----
+`Go` · `Java` · `Spring` · `Kafka` · `Redis` · `MySQL` · `Docker` · `Linux`
 
-<h4 align="center">Tech Stack</h4>
+*OpenSource For Fun. NOT For Benefit.* &nbsp;·&nbsp; *Smile 4Ever. My Lover Sum7er.*
 
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=go,java,spring,docker,kafka,mysql,redis,linux,git,python&theme=dark&perline=10"
-    alt="Tech Stack"
-  />
-</p>
-
----
-
-<h4 align="center">Open-Source Contributions · 2026 (34 Merged · 9 Open)</h4>
-
-| Project | Merged | Highlights |
-|:--|:--|:--|
-| [Apache Dubbo-Go-Pixiu](https://github.com/apache/dubbo-go-pixiu) | 16 PRs | Admin v2 React UI &amp; lifecycle ([#1026](https://github.com/apache/dubbo-go-pixiu/pull/1026), [#1071](https://github.com/apache/dubbo-go-pixiu/pull/1071), [#1087](https://github.com/apache/dubbo-go-pixiu/pull/1087), [#1112](https://github.com/apache/dubbo-go-pixiu/pull/1112)); gRPC/Dubbo error mapping &amp; xDS fix ([#1092](https://github.com/apache/dubbo-go-pixiu/pull/1092), [#1099](https://github.com/apache/dubbo-go-pixiu/pull/1099), [#1100](https://github.com/apache/dubbo-go-pixiu/pull/1100)); CI, docs &amp; samples ([#1085](https://github.com/apache/dubbo-go-pixiu/pull/1085), [#1108](https://github.com/apache/dubbo-go-pixiu/pull/1108), [samples#190](https://github.com/apache/dubbo-go-pixiu-samples/pull/190)) |
-| [Apache Dubbo-Go](https://github.com/apache/dubbo-go)  | 11 PRs | Scoped extension config ([#3687](https://github.com/apache/dubbo-go/pull/3687), [ext#32](https://github.com/apache/dubbo-go-extensions/pull/32)); RPC reliability &amp; shutdown ([#3591](https://github.com/apache/dubbo-go/pull/3591), [#3579](https://github.com/apache/dubbo-go/pull/3579), [#3574](https://github.com/apache/dubbo-go/pull/3574)); metadata &amp; multi-registry ([#3395](https://github.com/apache/dubbo-go/pull/3395), [#3369](https://github.com/apache/dubbo-go/pull/3369)) |
-| [OceanBase PowerContext](https://github.com/oceanbase/powercontext) | 4 PRs | OpenClaw memory plugin &amp; Claude Code integration ([#1282](https://github.com/oceanbase/powercontext/pull/1282), [#1237](https://github.com/oceanbase/powercontext/pull/1237)); `pc` workflows ([#1569](https://github.com/oceanbase/powercontext/pull/1569)) |
-| [tRPC-Agent-Go](https://github.com/trpc-group/trpc-agent-go) | 3 PRs | A2A identity coordination &amp; decoupling ([#2406](https://github.com/trpc-group/trpc-agent-go/pull/2406), [#2163](https://github.com/trpc-group/trpc-agent-go/pull/2163)); task cancellation timing ([#2295](https://github.com/trpc-group/trpc-agent-go/pull/2295)) |
-
-> **Open PRs:** Dubbo-Go-Pixiu ([#1098](https://github.com/apache/dubbo-go-pixiu/pull/1098), [#1109](https://github.com/apache/dubbo-go-pixiu/pull/1109), [#1113](https://github.com/apache/dubbo-go-pixiu/pull/1113)–[#1116](https://github.com/apache/dubbo-go-pixiu/pull/1116)) · Dubbo-Go ([#3450](https://github.com/apache/dubbo-go/pull/3450)) · PowerContext ([#3193](https://github.com/oceanbase/powercontext/pull/3193)) · tRPC-Agent-Go ([#2457](https://github.com/trpc-group/trpc-agent-go/pull/2457))
-
----
-
-<h4 align="center">XnLemon's Blog</h4>
-
-- [Something](https://xnlemon.top/something/) · 随便聊聊近况和一些感受而已啦 -w-
-- [Agent专栏 - tRPC-Agent-Go - Memory](https://xnlemon.top/trpc-agent-go-memory/) · tRPC-Agent-Go 框架解析
-- [Agent专栏 - tRPC-Agent-Go - Session / Context](https://xnlemon.top/trpc-agent-go-session-context/) · tRPC-Agent-Go 框架解析
-
----
-
-<h4 align="center">GitHub Stats</h4>
-
-<table align="center">
-  <tr>
-    <td>
-      <img
-        height="150em"
-        src="https://github-stats-extended.vercel.app/api?username=xnlemon&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
-        alt="GitHub Stats"
-      />
-    </td>
-    <td>
-      <img
-        height="150em"
-        src="https://github-stats-extended.vercel.app/api/top-langs/?username=xnlemon&layout=compact&theme=tokyonight&hide_border=true"
-        alt="Top Languages"
-      />
-    </td>
-  </tr>
-</table>
+<br clear="both"/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=xnlemon&label=Profile%20Views&color=bb9af7&style=flat" alt="Profile Views" />
-  <a href="https://ghfind.com/u/xnlemon?ref=badge">
-    <img src="https://ghfind.com/api/badge/xnlemon?lang=zh" alt="GitHub Roast 评分徽章" />
-  </a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
+    <img width="740" src="assets/metrics-light.svg" alt="XnLemon 2026 GitHub Activity — 711 commits, 432 pull requests, 90 PR reviews, 40 upstream merged PRs">
+  </picture>
 </p>
 
-<p align="center">
-  📫 QQ: 1604009816 · E-Mail: xianingawa@gmail.com<br/>
-  OpenSource For Fun. NOT For Benefit. · 🔭 Still Working &amp;&amp; Finding Better Job.
-</p>
+### Selected Work · 2026
+
+**[Apache Dubbo-Go-Pixiu](https://github.com/apache/dubbo-go-pixiu)** (+ [Samples](https://github.com/apache/dubbo-go-pixiu-samples)) &nbsp;·&nbsp; `21 merged`
+<br/>React Admin v2 UI & lifecycle ([#1026](https://github.com/apache/dubbo-go-pixiu/pull/1026), [#1071](https://github.com/apache/dubbo-go-pixiu/pull/1071), [#1112](https://github.com/apache/dubbo-go-pixiu/pull/1112), [#1113](https://github.com/apache/dubbo-go-pixiu/pull/1113)), MCP SSE & timeout/gRPC error handling ([#1098](https://github.com/apache/dubbo-go-pixiu/pull/1098), [#1099](https://github.com/apache/dubbo-go-pixiu/pull/1099), [#1119](https://github.com/apache/dubbo-go-pixiu/pull/1119)), CI & samples ([#1085](https://github.com/apache/dubbo-go-pixiu/pull/1085), [samples#190](https://github.com/apache/dubbo-go-pixiu-samples/pull/190))
+
+**[Apache Dubbo-Go](https://github.com/apache/dubbo-go)** (+ [Extensions](https://github.com/apache/dubbo-go-extensions)) &nbsp;·&nbsp; `11 merged`
+<br/>Scoped extension config ([#3687](https://github.com/apache/dubbo-go/pull/3687), [ext#32](https://github.com/apache/dubbo-go-extensions/pull/32)), RPC reliability & graceful shutdown ([#3591](https://github.com/apache/dubbo-go/pull/3591), [#3579](https://github.com/apache/dubbo-go/pull/3579), [#3574](https://github.com/apache/dubbo-go/pull/3574)), metadata & multi-registry ([#3395](https://github.com/apache/dubbo-go/pull/3395), [#3369](https://github.com/apache/dubbo-go/pull/3369))
+
+**[OceanBase PowerContext](https://github.com/oceanbase/powercontext)** &nbsp;·&nbsp; `5 merged`
+<br/>OpenClaw memory plugin & Claude Code integration ([#1282](https://github.com/oceanbase/powercontext/pull/1282), [#1237](https://github.com/oceanbase/powercontext/pull/1237), [#3193](https://github.com/oceanbase/powercontext/pull/3193)), `pc` workflows ([#1569](https://github.com/oceanbase/powercontext/pull/1569))
+
+**[tRPC-Agent-Go](https://github.com/trpc-group/trpc-agent-go)** &nbsp;·&nbsp; `3 merged`
+<br/>A2A identity coordination & decoupling ([#2406](https://github.com/trpc-group/trpc-agent-go/pull/2406), [#2163](https://github.com/trpc-group/trpc-agent-go/pull/2163)), task cancellation timing ([#2295](https://github.com/trpc-group/trpc-agent-go/pull/2295))
+
+> **In review (9):** Pixiu ([#1114](https://github.com/apache/dubbo-go-pixiu/pull/1114)–[#1116](https://github.com/apache/dubbo-go-pixiu/pull/1116)) · PowerContext ([#3413](https://github.com/oceanbase/powercontext/pull/3413)–[#3415](https://github.com/oceanbase/powercontext/pull/3415), [#3420](https://github.com/oceanbase/powercontext/pull/3420)) · Dubbo-Go ([#3450](https://github.com/apache/dubbo-go/pull/3450)) · tRPC-Agent-Go ([#2457](https://github.com/trpc-group/trpc-agent-go/pull/2457))
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/corner-bl-dark.webp">
+  <img align="left" width="250" src="assets/corner-bl-light.webp" alt="Bottom-left moonlit flower meadow illustration with a red ribbon">
+</picture>
+
+### Writing
+
+- [tRPC-Agent-Go · Memory](https://xnlemon.top/trpc-agent-go-memory/) — Agent 记忆机制源码解析
+- [tRPC-Agent-Go · Session / Context](https://xnlemon.top/trpc-agent-go-session-context/) — 会话与上下文管理
+- [Something](https://xnlemon.top/something/) — 随笔与近况 · [xnlemon.top](https://xnlemon.top/)
+
+### Connect
+
+- Email · `xianingawa@gmail.com` &nbsp;/&nbsp; QQ · `1604009816`
+- 🔭 Still Working && Finding Better Job.
+
+<br clear="both"/>
