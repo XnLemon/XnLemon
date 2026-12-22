@@ -24,33 +24,29 @@
   <line x1="194" y1="74" x2="194" y2="128" stroke="#ebe6dd" stroke-width="1"/>
   <line x1="370" y1="74" x2="370" y2="128" stroke="#ebe6dd" stroke-width="1"/>
   <line x1="546" y1="74" x2="546" y2="128" stroke="#ebe6dd" stroke-width="1"/>
-
   <g>
     <circle cx="105" cy="54" r="6.5" fill="#d63649" fill-opacity="0.16"/>
     <circle cx="105" cy="54" r="3.4" fill="#d63649" stroke="#fdfcfa" stroke-width="1.6"/>
     <text x="105" y="94" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#1f2328" letter-spacing="-0.4">711</text>
-    <text x="105" y="114" text-anchor="middle" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#424a53">Commits</text>
-    <text x="105" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7a828c">past 12 months</text>
-  </g>
-  <g>
+    <text x="105" y="114" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#424a53">Commits</text>
+    <text x="105" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6e7781">past 12 months</text>
+  </g>  <g>
     <circle cx="282" cy="54" r="6.5" fill="#d63649" fill-opacity="0.16"/>
     <circle cx="282" cy="54" r="3.4" fill="#d63649" stroke="#fdfcfa" stroke-width="1.6"/>
     <text x="282" y="94" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#1f2328" letter-spacing="-0.4">432</text>
-    <text x="282" y="114" text-anchor="middle" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#424a53">Pull Requests</text>
-    <text x="282" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7a828c">authored</text>
-  </g>
-  <g>
+    <text x="282" y="114" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#424a53">Pull Requests</text>
+    <text x="282" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6e7781">authored</text>
+  </g>  <g>
     <circle cx="458" cy="54" r="6.5" fill="#d63649" fill-opacity="0.16"/>
     <circle cx="458" cy="54" r="3.4" fill="#d63649" stroke="#fdfcfa" stroke-width="1.6"/>
     <text x="458" y="94" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#1f2328" letter-spacing="-0.4">90</text>
-    <text x="458" y="114" text-anchor="middle" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#424a53">PR Reviews</text>
-    <text x="458" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7a828c">code reviews</text>
-  </g>
-  <g>
+    <text x="458" y="114" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#424a53">PR Reviews</text>
+    <text x="458" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6e7781">code reviews</text>
+  </g>  <g>
     <circle cx="635" cy="54" r="6.5" fill="#d63649" fill-opacity="0.16"/>
     <circle cx="635" cy="54" r="3.4" fill="#d63649" stroke="#fdfcfa" stroke-width="1.6"/>
     <text x="635" y="94" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="25" font-weight="700" fill="#1f2328" letter-spacing="-0.4">40</text>
-    <text x="635" y="114" text-anchor="middle" font-family="'SF Pro Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#424a53">Upstream Merged</text>
-    <text x="635" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#7a828c">Apache · OB · tRPC</text>
+    <text x="635" y="114" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#424a53">Upstream Merged</text>
+    <text x="635" y="130" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6e7781">Apache · OB · tRPC</text>
   </g>
 </svg>
