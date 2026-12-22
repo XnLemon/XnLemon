@@ -1,4 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="740" height="194" viewBox="0 0 740 194" role="img" aria-label="Tsukuyomi 2026 Orbit — 711 commits, 432 pull requests, 90 PR reviews, 40 upstream merged PRs">
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="198" viewBox="0 0 740 198" role="img" aria-label="Tsukuyomi 2026 Orbit — 711 commits, 432 pull requests, 90 PR reviews, 40 upstream merged PRs">
+  <style>
+    @keyframes spinSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes pulseSoft { 0%, 100% { opacity: 0.14; } 50% { opacity: 0.34; } }
+    @keyframes twinkle { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.95; } }
+    @keyframes floatSoft { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+    .spin-orbit { transform-origin: 48px 84px; animation: spinSlow 42s linear infinite; }
+    .moon-halo { animation: pulseSoft 5.2s ease-in-out infinite; }
+    .star-a { animation: twinkle 3.6s ease-in-out infinite; }
+    .star-b { animation: twinkle 4.8s ease-in-out 1.4s infinite; }
+    .star-c { animation: twinkle 5.6s ease-in-out 2.6s infinite; }
+    .float-y { animation: floatSoft 6s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .spin-orbit, .moon-halo, .star-a, .star-b, .star-c, .float-y { animation: none !important; }
+    }
+  </style>
   <defs>
     <linearGradient id="thread-light" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#d63649" stop-opacity="0.1"/>
@@ -8,78 +23,88 @@
     </linearGradient>
     <linearGradient id="orbit-grad-light" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#258f84" stop-opacity="0.08"/>
-      <stop offset="50%" stop-color="#c98a1e" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#c98a1e" stop-opacity="0.48"/>
       <stop offset="100%" stop-color="#258f84" stop-opacity="0.08"/>
     </linearGradient>
   </defs>
 
-  <!-- Subtle Cyber-Wa HUD Corner Brackets (no closed box) -->
+  <!-- Subtle Cyber-Wa HUD Corner Brackets -->
   <path d="M 10 26 L 10 12 L 24 12" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
   <path d="M 730 26 L 730 12 L 716 12" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
-  <path d="M 10 168 L 10 182 L 24 182" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
-  <path d="M 730 168 L 730 182 L 716 182" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
+  <path d="M 10 172 L 10 186 L 24 186" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
+  <path d="M 730 172 L 730 186 L 716 186" fill="none" stroke="#dfd9ce" stroke-width="1.2"/>
 
   <!-- Eyebrow -->
   <text x="36" y="25" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="#7a828c">TSUKUYOMI · 2026</text>
   <text x="704" y="25" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" letter-spacing="1.2" fill="#7a828c">☾ ORBITAL LOG</text>
 
-  <g>
-    <circle cx="370" cy="34" r="16" fill="#f3cf7a" fill-opacity="0.14"/>
-    <circle cx="370" cy="34" r="10.5" fill="#c98a1e" fill-opacity="0.92"/>
-    <circle cx="364.5" cy="31.5" r="9.2" fill="#ffffff"/>
-    <path d="M 392 22 L 393.5 25 L 396.5 26.5 L 393.5 28 L 392 31 L 390.5 28 L 387.5 26.5 L 390.5 25 Z" fill="#c98a1e" fill-opacity="0.85"/>
-    <circle cx="344" cy="28" r="1.4" fill="#258f84" fill-opacity="0.8"/>
-    <circle cx="399" cy="40" r="1.2" fill="#d63649" fill-opacity="0.8"/>
+  <g class="float-y">
+    <circle class="moon-halo" cx="370" cy="36" r="20" fill="#f3cf7a"/>
+    <circle cx="370" cy="36" r="10.8" fill="#c98a1e" fill-opacity="0.94"/>
+    <circle cx="364.3" cy="33.4" r="9.4" fill="#ffffff"/>
+    <path class="star-a" d="M 393 22 L 394.6 25.4 L 398 27 L 394.6 28.6 L 393 32 L 391.4 28.6 L 388 27 L 391.4 25.4 Z" fill="#c98a1e"/>
+    <circle class="star-b" cx="342" cy="29" r="1.5" fill="#258f84"/>
+    <circle class="star-c" cx="401" cy="42" r="1.3" fill="#d63649"/>
   </g>
-  <g opacity="0.55">
-    <line x1="22" y1="36" x2="22" y2="156" stroke="#258f84" stroke-width="1.6" stroke-linecap="round"/>
+  <g opacity="0.58">
+    <line x1="22" y1="36" x2="22" y2="160" stroke="#258f84" stroke-width="1.6" stroke-linecap="round"/>
     <line x1="17" y1="74" x2="27" y2="74" stroke="#258f84" stroke-width="1.5" stroke-linecap="round"/>
-    <line x1="17" y1="118" x2="27" y2="118" stroke="#258f84" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="17" y1="120" x2="27" y2="120" stroke="#258f84" stroke-width="1.5" stroke-linecap="round"/>
     <path d="M 22 72 Q 36 62 46 66 Q 35 76 22 74 Z" fill="#258f84" fill-opacity="0.55"/>
-    <path d="M 22 116 Q 10 108 6 112 Q 13 120 22 118 Z" fill="#258f84" fill-opacity="0.45"/>
+    <path d="M 22 118 Q 10 110 6 114 Q 13 122 22 120 Z" fill="#258f84" fill-opacity="0.45"/>
   </g>
-  <g opacity="0.55">
-    <line x1="718" y1="36" x2="718" y2="156" stroke="#258f84" stroke-width="1.6" stroke-linecap="round"/>
-    <line x1="713" y1="68" x2="723" y2="68" stroke="#258f84" stroke-width="1.5" stroke-linecap="round"/>
-    <line x1="713" y1="114" x2="723" y2="114" stroke="#258f84" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 718 66 Q 704 56 694 60 Q 705 70 718 68 Z" fill="#258f84" fill-opacity="0.55"/>
-    <path d="M 718 112 Q 729 104 734 108 Q 727 116 718 114 Z" fill="#258f84" fill-opacity="0.45"/>
+  <g opacity="0.58">
+    <line x1="718" y1="36" x2="718" y2="160" stroke="#258f84" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="713" y1="70" x2="723" y2="70" stroke="#258f84" stroke-width="1.5" stroke-linecap="round"/>
+    <line x1="713" y1="116" x2="723" y2="116" stroke="#258f84" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M 718 68 Q 704 58 694 62 Q 705 72 718 70 Z" fill="#258f84" fill-opacity="0.55"/>
+    <path d="M 718 114 Q 729 106 734 110 Q 727 118 718 116 Z" fill="#258f84" fill-opacity="0.45"/>
+  </g>
+  <g>
+    <circle class="star-b" cx="64" cy="54" r="1.4" fill="#c98a1e"/>
+    <circle class="star-c" cx="195" cy="58" r="1.2" fill="#258f84"/>
+    <circle class="star-a" cx="548" cy="56" r="1.3" fill="#c98a1e"/>
+    <circle class="star-b" cx="676" cy="50" r="1.4" fill="#d63649"/>
   </g>
 
   <!-- Celestial Orbital Arcs -->
-  <path d="M 32 108 Q 370 28 708 108" fill="none" stroke="url(#orbit-grad-light)" stroke-width="1.1" stroke-dasharray="4 4"/>
-  <path d="M 76 116 Q 370 50 664 116" fill="none" stroke="#cfc8bc" stroke-width="0.9" stroke-opacity="0.55"/>
+  <path d="M 32 110 Q 370 28 708 110" fill="none" stroke="url(#orbit-grad-light)" stroke-width="1.1" stroke-dasharray="4 4"/>
+  <path d="M 76 118 Q 370 50 664 118" fill="none" stroke="#cfc8bc" stroke-width="0.9" stroke-opacity="0.55"/>
 
-  <!-- Signature Red Thread -->
-  <path d="M 18 102 C 58 84, 78 96, 108 96 C 166 96, 220 74, 282 86 C 344 98, 396 108, 458 98 C 518 88, 574 82, 632 88 C 674 92, 698 84, 722 76" fill="none" stroke="url(#thread-light)" stroke-width="1.75" stroke-linecap="round"/>
+  <!-- Signature Red Thread + Gliding Light Pulse -->
+  <path id="red-thread-path" d="M 18 104 C 58 86, 78 98, 108 98 C 166 98, 220 76, 282 88 C 344 100, 396 110, 458 100 C 518 90, 574 84, 632 90 C 674 94, 698 86, 722 78" fill="none" stroke="url(#thread-light)" stroke-width="1.75" stroke-linecap="round"/>
+  <circle r="2.6" fill="#c98a1e" fill-opacity="0.9">
+    <animateMotion dur="9s" repeatCount="indefinite" path="M 18 104 C 58 86, 78 98, 108 98 C 166 98, 220 76, 282 88 C 344 100, 396 110, 458 100 C 518 90, 574 84, 632 90 C 674 94, 698 86, 722 78"/>
+    <animate attributeName="opacity" values="0;0.95;0.95;0" keyTimes="0;0.12;0.88;1" dur="9s" repeatCount="indefinite"/>
+  </circle>
 
   <g>
-    <circle cx="108" cy="96" r="8.5" fill="#d63649" fill-opacity="0.14"/>
-    <circle cx="108" cy="96" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
-    <line x1="108" y1="105" x2="108" y2="116" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
-    <text x="108" y="144" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">711</text>
-    <text x="108" y="164" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Commits</text>
-    <text x="108" y="180" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">12-month orbit</text>
+    <circle cx="108" cy="98" r="9" fill="#d63649" fill-opacity="0.14"/>
+    <circle cx="108" cy="98" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="108" y1="107" x2="108" y2="118" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="108" y="146" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">711</text>
+    <text x="108" y="166" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Commits</text>
+    <text x="108" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">12-month orbit</text>
   </g>  <g>
-    <circle cx="282" cy="86" r="8.5" fill="#d63649" fill-opacity="0.14"/>
-    <circle cx="282" cy="86" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
-    <line x1="282" y1="95" x2="282" y2="106" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
-    <text x="282" y="144" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">432</text>
-    <text x="282" y="164" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Pull Requests</text>
-    <text x="282" y="180" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">authored</text>
+    <circle cx="282" cy="88" r="9" fill="#d63649" fill-opacity="0.14"/>
+    <circle cx="282" cy="88" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="282" y1="97" x2="282" y2="108" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="282" y="146" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">432</text>
+    <text x="282" y="166" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Pull Requests</text>
+    <text x="282" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">authored</text>
   </g>  <g>
-    <circle cx="458" cy="98" r="8.5" fill="#d63649" fill-opacity="0.14"/>
-    <circle cx="458" cy="98" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
-    <line x1="458" y1="107" x2="458" y2="118" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
-    <text x="458" y="144" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">90</text>
-    <text x="458" y="164" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">PR Reviews</text>
-    <text x="458" y="180" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">code reviews</text>
+    <circle cx="458" cy="100" r="9" fill="#d63649" fill-opacity="0.14"/>
+    <circle cx="458" cy="100" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="458" y1="109" x2="458" y2="120" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="458" y="146" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">90</text>
+    <text x="458" y="166" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">PR Reviews</text>
+    <text x="458" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">code reviews</text>
   </g>  <g>
-    <circle cx="632" cy="88" r="8.5" fill="#d63649" fill-opacity="0.14"/>
-    <circle cx="632" cy="88" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
-    <line x1="632" y1="97" x2="632" y2="108" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
-    <text x="632" y="144" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">40</text>
-    <text x="632" y="164" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Upstream Merged</text>
-    <text x="632" y="180" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">Apache · OB · tRPC</text>
+    <circle cx="632" cy="90" r="9" fill="#d63649" fill-opacity="0.14"/>
+    <circle cx="632" cy="90" r="3.6" fill="#d63649" stroke="#ffffff" stroke-width="1.6"/>
+    <line x1="632" y1="99" x2="632" y2="110" stroke="#cfc8bc" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="632" y="146" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#1f2328" letter-spacing="-0.5">40</text>
+    <text x="632" y="166" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3b434c">Upstream Merged</text>
+    <text x="632" y="182" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" fill="#6b737d">Apache · OB · tRPC</text>
   </g>
 </svg>
