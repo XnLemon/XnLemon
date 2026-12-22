@@ -68,11 +68,11 @@ BLOGS = [
 def render_hero(theme_name: str, avatar_b64: str) -> str:
     """Transparent-background Hero: Avatar / Name / Signature (3 clean blocks)."""
     t = THEMES[theme_name]
-    w, h = 450, 260
+    w, h = 425, 310
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="XnLemon (Nene7ko) — Backend Engineer">
   <defs>
     <clipPath id="avatar-clip">
-      <circle cx="46" cy="54" r="36"/>
+      <circle cx="48" cy="84" r="38"/>
     </clipPath>
     <linearGradient id="hero-line-{theme_name}" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="{t['thread']}" stop-opacity="0.95"/>
@@ -80,23 +80,23 @@ def render_hero(theme_name: str, avatar_b64: str) -> str:
     </linearGradient>
   </defs>
 
-  <!-- Block 1: Avatar -->
-  <circle cx="46" cy="54" r="39.5" fill="none" stroke="{t['avatar_ring']}" stroke-width="1.5" stroke-opacity="0.7"/>
-  <image href="data:image/png;base64,{avatar_b64}" x="10" y="18" width="72" height="72" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>
+  <!-- Block 1: Avatar (synced with GitHub) -->
+  <circle cx="48" cy="84" r="41.5" fill="none" stroke="{t['avatar_ring']}" stroke-width="1.5" stroke-opacity="0.72"/>
+  <image href="data:image/png;base64,{avatar_b64}" x="10" y="46" width="76" height="76" clip-path="url(#avatar-clip)" preserveAspectRatio="xMidYMid slice"/>
 
   <!-- Block 2: Name -->
-  <text x="102" y="52" font-family="{FONT_SANS}" font-size="30" font-weight="700" fill="{t['value']}" letter-spacing="-0.6">XnLemon</text>
-  <text x="103" y="75" font-family="{FONT_MONO}" font-size="12.5" fill="{t['sub']}">a.k.a. Nene7ko · Backend Engineer</text>
+  <text x="106" y="82" font-family="{FONT_SANS}" font-size="31" font-weight="700" fill="{t['value']}" letter-spacing="-0.6">XnLemon</text>
+  <text x="107" y="106" font-family="{FONT_MONO}" font-size="12.5" fill="{t['sub']}">a.k.a. Nene7ko · Backend Engineer</text>
 
   <!-- Subtle Red Thread Divider -->
-  <path d="M 10 118 C 120 112, 240 124, 380 116" fill="none" stroke="url(#hero-line-{theme_name})" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 10 152 C 120 146, 235 158, 375 150" fill="none" stroke="url(#hero-line-{theme_name})" stroke-width="1.5" stroke-linecap="round"/>
 
   <!-- Block 3: Signature -->
-  <text x="10" y="152" font-family="{FONT_SANS}" font-size="14" font-weight="500" fill="{t['label']}">Go / Java · Microservices · AI Agent Infra</text>
-  <text x="10" y="182" font-family="{FONT_SANS}" font-size="13" fill="{t['sub']}">OpenSource For Fun. NOT For Benefit.</text>
-  <text x="10" y="206" font-family="{FONT_SANS}" font-size="13" fill="{t['sub']}">Smile 4Ever. My Lover Sum7er.</text>
+  <text x="10" y="188" font-family="{FONT_SANS}" font-size="14" font-weight="500" fill="{t['label']}">Go / Java · Microservices · AI Agent Infra</text>
+  <text x="10" y="218" font-family="{FONT_SANS}" font-size="13" fill="{t['sub']}">OpenSource For Fun. NOT For Benefit.</text>
+  <text x="10" y="242" font-family="{FONT_SANS}" font-size="13" fill="{t['sub']}">Smile 4Ever. My Lover Sum7er.</text>
 
-  <text x="10" y="240" font-family="{FONT_MONO}" font-size="11" fill="{t['eyebrow']}">Go · Java · Spring · Kafka · Redis · MySQL · Docker</text>
+  <text x="10" y="278" font-family="{FONT_MONO}" font-size="11" fill="{t['eyebrow']}">Go · Java · Spring · Kafka · Redis · MySQL · Docker</text>
 </svg>
 """
 

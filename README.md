@@ -1,11 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/corner-tr-dark.webp">
-  <img align="right" width="245" src="assets/corner-tr-light.webp" alt="Top-right flower meadow illustration with a red ribbon">
+  <img align="right" width="315" src="assets/corner-tr-light.webp" alt="Top-right flower meadow illustration with a red ribbon">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <img width="450" src="assets/hero-light.svg" alt="XnLemon (Nene7ko) — Backend Engineer">
+  <img width="425" src="assets/hero-light.svg" alt="XnLemon (Nene7ko) — Backend Engineer">
 </picture>
 
 <br clear="both"/>
@@ -53,35 +53,36 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/corner-bl-dark.webp">
-  <img align="left" width="245" src="assets/corner-bl-light.webp" alt="Bottom-left moonlit flower meadow illustration with a red ribbon">
+  <img align="left" width="315" src="assets/corner-bl-light.webp" alt="Bottom-left moonlit flower meadow illustration with a red ribbon">
 </picture>
 
+<br/>
 <br/>
 
 <a href="https://xnlemon.top/trpc-agent-go-memory/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/blog-memory-dark.svg">
-    <img width="440" src="assets/blog-memory-light.svg" alt="tRPC-Agent-Go · Memory">
+    <img width="420" src="assets/blog-memory-light.svg" alt="tRPC-Agent-Go · Memory">
   </picture>
 </a>
 
 <a href="https://xnlemon.top/trpc-agent-go-session-context/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/blog-session-dark.svg">
-    <img width="440" src="assets/blog-session-light.svg" alt="tRPC-Agent-Go · Session / Context">
+    <img width="420" src="assets/blog-session-light.svg" alt="tRPC-Agent-Go · Session / Context">
   </picture>
 </a>
 
 <a href="https://xnlemon.top/something/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/blog-something-dark.svg">
-    <img width="440" src="assets/blog-something-light.svg" alt="Something · xnlemon.top">
+    <img width="420" src="assets/blog-something-light.svg" alt="Something · xnlemon.top">
   </picture>
 </a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg">
-  <img width="440" src="assets/connect-light.svg" alt="Contact XnLemon">
+  <img width="420" src="assets/connect-light.svg" alt="Contact XnLemon">
 </picture>
 
 <br clear="both"/>
