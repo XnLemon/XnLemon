@@ -23,35 +23,13 @@
 <br/>
 
 <p align="center">
-  <a href="https://github.com/apache/dubbo-go-pixiu">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-pixiu-dark.svg">
-      <img width="362" src="assets/card-pixiu-light.svg" alt="Apache Dubbo-Go-Pixiu — 21 merged">
-    </picture>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/apache/dubbo-go">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-dubbo-dark.svg">
-      <img width="362" src="assets/card-dubbo-light.svg" alt="Apache Dubbo-Go — 11 merged">
-    </picture>
-  </a>
+  <a href="https://github.com/apache/dubbo-go-pixiu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pixiu-dark.svg"><img width="340" src="assets/card-pixiu-light.svg" alt="Apache Dubbo-Go-Pixiu — 21 merged"></picture></a>
+  <a href="https://github.com/apache/dubbo-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dubbo-dark.svg"><img width="340" src="assets/card-dubbo-light.svg" alt="Apache Dubbo-Go — 11 merged"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/oceanbase/powercontext">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-powercontext-dark.svg">
-      <img width="362" src="assets/card-powercontext-light.svg" alt="OceanBase PowerContext — 5 merged">
-    </picture>
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/trpc-group/trpc-agent-go">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/card-trpc-dark.svg">
-      <img width="362" src="assets/card-trpc-light.svg" alt="tRPC-Agent-Go — 3 merged">
-    </picture>
-  </a>
+  <a href="https://github.com/oceanbase/powercontext"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-powercontext-dark.svg"><img width="340" src="assets/card-powercontext-light.svg" alt="OceanBase PowerContext — 5 merged"></picture></a>
+  <a href="https://github.com/trpc-group/trpc-agent-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trpc-dark.svg"><img width="340" src="assets/card-trpc-light.svg" alt="tRPC-Agent-Go — 3 merged"></picture></a>
 </p>
 
 <br/>
@@ -67,26 +45,11 @@
 </picture>
 
 <!-- BLOG:START -->
-<a href="https://xnlemon.top/#post/letter-to-xianing-2026">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/blog-1-dark.svg">
-    <img width="420" src="assets/blog-1-light.svg" alt="给夏柠的信，写在 2026 年末">
-  </picture>
-</a>
+<a href="https://xnlemon.top/#post/letter-to-xianing-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-1-dark.svg"><img width="420" src="assets/blog-1-light.svg" alt="给夏柠的信，写在 2026 年末"></picture></a>
 
-<a href="https://xnlemon.top/#post/feat-dubbo-go-extension">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/blog-2-dark.svg">
-    <img width="420" src="assets/blog-2-light.svg" alt="Dubbo-go - 统一 Extension Feat">
-  </picture>
-</a>
+<a href="https://xnlemon.top/#post/feat-dubbo-go-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-2-dark.svg"><img width="420" src="assets/blog-2-light.svg" alt="Dubbo-go - 统一 Extension Feat"></picture></a>
 
-<a href="https://xnlemon.top/#post/powercontext-openclaw">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/blog-3-dark.svg">
-    <img width="420" src="assets/blog-3-light.svg" alt="OpenClaw 接入 PowerContext：让常驻 Agent 记住上下文，也能把工作交下去">
-  </picture>
-</a>
+<a href="https://xnlemon.top/#post/powercontext-openclaw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-3-dark.svg"><img width="420" src="assets/blog-3-light.svg" alt="OpenClaw 接入 PowerContext：让常驻 Agent 记住上下文，也能把工作交下去"></picture></a>
 <!-- BLOG:END -->
 
 <picture>

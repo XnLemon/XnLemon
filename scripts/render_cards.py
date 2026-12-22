@@ -67,7 +67,7 @@ METRICS = [
 PROJECTS = [
     ("pixiu", "Apache Dubbo-Go-Pixiu", "21 merged", "Admin v2 React UI · MCP SSE · gRPC/HTTP proxy", 1),
     ("dubbo", "Apache Dubbo-Go", "11 merged", "Scoped extension API · RPC reliability · Metadata", 2),
-    ("powercontext", "OceanBase PowerContext", "5 merged", "OpenClaw memory plugin · Claude Code · Workflows", 3),
+    ("powercontext", "OceanBase PowerContext", "5 merged", "OpenClaw memory · Claude Code · Workflows", 3),
     ("trpc", "tRPC-Agent-Go", "3 merged", "A2A identity coordination · Task cancellation", 4),
 ]
 
@@ -480,12 +480,10 @@ def update_readme_blogs(readme_path: str, posts: list[dict]) -> None:
         url = f"{BLOG_BASE_URL}{post['id']}"
         alt = escape(post["title"], {'"': "&quot;"})
         blocks.append(
-            f'<a href="{url}">\n'
-            f"  <picture>\n"
-            f'    <source media="(prefers-color-scheme: dark)" srcset="assets/blog-{i}-dark.svg">\n'
-            f'    <img width="420" src="assets/blog-{i}-light.svg" alt="{alt}">\n'
-            f"  </picture>\n"
-            f"</a>"
+            f'<a href="{url}"><picture>'
+            f'<source media="(prefers-color-scheme: dark)" srcset="assets/blog-{i}-dark.svg">'
+            f'<img width="420" src="assets/blog-{i}-light.svg" alt="{alt}">'
+            f"</picture></a>"
         )
     replacement = "<!-- BLOG:START -->\n" + "\n\n".join(blocks) + "\n<!-- BLOG:END -->"
     updated, count = re.subn(
