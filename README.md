@@ -10,12 +10,17 @@
 
 <br clear="both"/>
 
+<br/>
+<br/>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-    <img width="740" src="assets/metrics-light.svg" alt="XnLemon 2026 GitHub Activity — 711 commits, 432 pull requests, 90 PR reviews, 40 upstream merged PRs">
+    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2026 Orbit — 711 commits, 432 pull requests, 90 PR reviews, 40 upstream merged PRs">
   </picture>
 </p>
+
+<br/>
 
 <p align="center">
   <a href="https://github.com/apache/dubbo-go-pixiu">
