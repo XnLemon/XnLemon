@@ -326,6 +326,17 @@ def render_blog_strip(theme_name: str, title: str, desc: str, idx: str) -> str:
 """
 
 
+def render_writing_header(theme_name: str) -> str:
+    """Transparent vertical-alignment header so the bottom-right column aligns flush with the bottom-left art."""
+    t = THEMES[theme_name]
+    w, h = 420, 84
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Writing and Connect">
+  <text x="4" y="72" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="{t['eyebrow']}">☾  WRITING · XNLEMON.TOP</text>
+  <line x1="205" y1="68.5" x2="416" y2="68.5" stroke="{t['border']}" stroke-width="0.9" stroke-opacity="0.7"/>
+</svg>
+"""
+
+
 def render_connect(theme_name: str) -> str:
     """Transparent minimal footer strip with red-thread & crescent moon closing flourish."""
     t = THEMES[theme_name]
@@ -358,6 +369,7 @@ def main():
         files = {
             f"hero-{theme}.svg": render_hero(theme, avatar_b64),
             f"metrics-{theme}.svg": render_metrics(theme),
+            f"writing-header-{theme}.svg": render_writing_header(theme),
             f"connect-{theme}.svg": render_connect(theme),
         }
         for slug, title, badge, desc, phase in PROJECTS:

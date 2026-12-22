@@ -61,8 +61,10 @@
   <img align="left" width="315" src="assets/corner-bl-light.webp" alt="Bottom-left moonlit flower meadow illustration with a red ribbon">
 </picture>
 
-<br/>
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/writing-header-dark.svg">
+  <img width="420" src="assets/writing-header-light.svg" alt="Writing · xnlemon.top">
+</picture>
 
 <a href="https://xnlemon.top/trpc-agent-go-memory/">
   <picture>
