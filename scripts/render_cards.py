@@ -112,9 +112,9 @@ def moon_icon(cx: float, cy: float, r: float, phase: int, color: str, cutout: st
 
 
 def render_hero(theme_name: str, avatar_b64: str) -> str:
-    """Transparent-background Hero: Avatar (rotating lunar ring) / Name / Signature."""
+    """Transparent-background Hero: Avatar / Name / Signature & Contact."""
     t = THEMES[theme_name]
-    w, h = 425, 310
+    w, h = 425, 332
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="XnLemon (Nene7ko) — Backend Engineer">
 {ANIM_CSS}
   <defs>
@@ -142,16 +142,18 @@ def render_hero(theme_name: str, avatar_b64: str) -> str:
   <text x="111" y="106" font-family="{FONT_MONO}" font-size="12" fill="{t['sub']}">a.k.a. Nene7ko · Backend Engineer</text>
 
   <!-- Red Thread + Twinkling Moon Star Divider -->
-  <path d="M 10 152 C 115 144, 235 160, 380 150" fill="none" stroke="url(#hero-line-{theme_name})" stroke-width="1.5" stroke-linecap="round"/>
-  <path class="star-a" d="M 386 145 L 387.8 148.8 L 391.6 150.5 L 387.8 152.2 L 386 156 L 384.2 152.2 L 380.4 150.5 L 384.2 148.8 Z" fill="{t['moon']}"/>
-  <circle class="star-b" cx="400" cy="144" r="1.3" fill="{t['bamboo']}"/>
+  <path d="M 10 150 C 115 142, 235 158, 380 148" fill="none" stroke="url(#hero-line-{theme_name})" stroke-width="1.5" stroke-linecap="round"/>
+  <path class="star-a" d="M 386 143 L 387.8 146.8 L 391.6 148.5 L 387.8 150.2 L 386 154 L 384.2 150.2 L 380.4 148.5 L 384.2 146.8 Z" fill="{t['moon']}"/>
+  <circle class="star-b" cx="400" cy="142" r="1.3" fill="{t['bamboo']}"/>
 
-  <!-- Block 3: Signature -->
-  <text x="10" y="188" font-family="{FONT_SANS}" font-size="14" font-weight="500" fill="{t['label']}">Go / Java · Microservices · AI Agent Infra</text>
-  <text x="10" y="218" font-family="{FONT_SANS}" font-size="13" fill="{t['sub']}">OpenSource For Fun. NOT For Benefit.</text>
-  <text x="10" y="242" font-family="{FONT_SANS}" font-size="13" fill="{t['sub']}">Smile 4Ever. My Lover Sum7er.</text>
+  <!-- Block 3: Signature & Contact -->
+  <text x="10" y="184" font-family="{FONT_SANS}" font-size="14" font-weight="500" fill="{t['label']}">Go / Java · Microservices · AI Agent Infra</text>
+  <text x="10" y="212" font-family="{FONT_SANS}" font-size="13" fill="{t['sub']}">OpenSource For Fun. NOT For Benefit.</text>
+  <text x="10" y="236" font-family="{FONT_SANS}" font-size="13" fill="{t['sub']}">Smile 4Ever. My Lover Sum7er.</text>
 
-  <text x="10" y="278" font-family="{FONT_MONO}" font-size="11" fill="{t['eyebrow']}">Go · Java · Spring · Kafka · Redis · MySQL · Docker</text>
+  <text x="10" y="270" font-family="{FONT_MONO}" font-size="11" fill="{t['eyebrow']}">Go · Java · Spring · Kafka · Redis · MySQL · Docker</text>
+  <circle cx="14" cy="297.5" r="2.6" fill="{t['thread']}"/>
+  <text x="24" y="301" font-family="{FONT_MONO}" font-size="11.5" fill="{t['label']}">xianingawa@gmail.com  ·  QQ 1604009816</text>
 </svg>
 """
 
@@ -329,19 +331,19 @@ def render_blog_strip(theme_name: str, title: str, desc: str, idx: str) -> str:
 def render_writing_header(theme_name: str) -> str:
     """Transparent vertical-alignment header so the bottom-right column aligns flush with the bottom-left art."""
     t = THEMES[theme_name]
-    w, h = 420, 84
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Writing and Connect">
-  <text x="4" y="72" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="{t['eyebrow']}">☾  WRITING · XNLEMON.TOP</text>
-  <line x1="205" y1="68.5" x2="416" y2="68.5" stroke="{t['border']}" stroke-width="0.9" stroke-opacity="0.7"/>
+    w, h = 420, 108
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Writing">
+  <text x="4" y="96" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="{t['eyebrow']}">☾  WRITING · XNLEMON.TOP</text>
+  <line x1="205" y1="92.5" x2="416" y2="92.5" stroke="{t['border']}" stroke-width="0.9" stroke-opacity="0.7"/>
 </svg>
 """
 
 
 def render_connect(theme_name: str) -> str:
-    """Transparent minimal footer strip with red-thread & crescent moon closing flourish."""
+    """Transparent minimal closing flourish & status strip."""
     t = THEMES[theme_name]
-    w, h = 420, 72
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Contact XnLemon">
+    w, h = 420, 50
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Still Working and Finding Better Job">
   <defs>
     <linearGradient id="foot-line-{theme_name}" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="{t['thread']}" stop-opacity="0.08"/>
@@ -351,8 +353,7 @@ def render_connect(theme_name: str) -> str:
   </defs>
   <path d="M 4 14 Q 105 9 200 14 T 416 14" fill="none" stroke="url(#foot-line-{theme_name})" stroke-width="1.2"/>
   <circle cx="210" cy="14" r="2.6" fill="{t['moon']}"/>
-  <text x="4" y="39" font-family="{FONT_MONO}" font-size="11.5" fill="{t['label']}">xianingawa@gmail.com  ·  QQ 1604009816</text>
-  <text x="4" y="60" font-family="{FONT_SANS}" font-size="12" fill="{t['sub']}">Still Working &amp;&amp; Finding Better Job.</text>
+  <text x="210" y="38" text-anchor="middle" font-family="{FONT_SANS}" font-size="12" fill="{t['sub']}">Still Working &amp;&amp; Finding Better Job.</text>
 </svg>
 """
 
