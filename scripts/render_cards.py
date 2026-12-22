@@ -189,21 +189,89 @@ def render_metrics(theme_name: str) -> str:
   </g>"""
         )
 
-    bamboo_left = f"""  <g opacity="0.58">
-    <line x1="22" y1="36" x2="22" y2="160" stroke="{t['bamboo']}" stroke-width="1.6" stroke-linecap="round"/>
-    <line x1="17" y1="74" x2="27" y2="74" stroke="{t['bamboo']}" stroke-width="1.5" stroke-linecap="round"/>
-    <line x1="17" y1="120" x2="27" y2="120" stroke="{t['bamboo']}" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 22 72 Q 36 62 46 66 Q 35 76 22 74 Z" fill="{t['bamboo']}" fill-opacity="0.55"/>
-    <path d="M 22 118 Q 10 110 6 114 Q 13 122 22 120 Z" fill="{t['bamboo']}" fill-opacity="0.45"/>
-  </g>"""
+    def bamboo_leaf(x, y, angle_deg, length, width, opacity):
+        """Slender pointed lance-shaped bamboo leaf blade."""
+        return (
+            f'<path d="M 0 0 Q {length * 0.38:.1f} {-width:.1f} {length:.1f} 0 '
+            f'Q {length * 0.38:.1f} {width:.1f} 0 0 Z" '
+            f'transform="translate({x:.1f} {y:.1f}) rotate({angle_deg})" '
+            f'fill="{t["bamboo"]}" fill-opacity="{opacity}"/>'
+        )
 
-    bamboo_right = f"""  <g opacity="0.58">
-    <line x1="718" y1="36" x2="718" y2="160" stroke="{t['bamboo']}" stroke-width="1.6" stroke-linecap="round"/>
-    <line x1="713" y1="70" x2="723" y2="70" stroke="{t['bamboo']}" stroke-width="1.5" stroke-linecap="round"/>
-    <line x1="713" y1="116" x2="723" y2="116" stroke="{t['bamboo']}" stroke-width="1.5" stroke-linecap="round"/>
-    <path d="M 718 68 Q 704 58 694 62 Q 705 72 718 70 Z" fill="{t['bamboo']}" fill-opacity="0.55"/>
-    <path d="M 718 114 Q 729 106 734 110 Q 727 118 718 116 Z" fill="{t['bamboo']}" fill-opacity="0.45"/>
-  </g>"""
+    def bamboo_culm(x_bot, y_bot, lean_dx, seg_heights, thickness, grad_id, opacity=0.82):
+        """Draw a real segmented bamboo stalk with tapered joints, node ridges, and twigs."""
+        parts = [f'<g opacity="{opacity}">']
+        cur_x, cur_y = float(x_bot), float(y_bot)
+        total_h = sum(seg_heights)
+        nodes = []
+        for idx, sh in enumerate(seg_heights):
+            nxt_x = cur_x + lean_dx * (sh / total_h)
+            nxt_y = cur_y - sh
+            # Slight organic taper as stalk rises
+            w_bot = thickness * (1.0 - idx * 0.06)
+            w_top = thickness * (1.0 - (idx + 1) * 0.06)
+            # Leave a tiny 1.6px breathing gap at each bamboo node joint
+            y0 = cur_y - (0.8 if idx > 0 else 0.0)
+            y1 = nxt_y + 0.8
+            parts.append(
+                f'<path d="M {cur_x - w_bot / 2:.1f} {y0:.1f} '
+                f'Q {(cur_x + nxt_x) / 2 - w_bot * 0.42:.1f} {(y0 + y1) / 2:.1f} {nxt_x - w_top / 2:.1f} {y1:.1f} '
+                f'L {nxt_x + w_top / 2:.1f} {y1:.1f} '
+                f'Q {(cur_x + nxt_x) / 2 + w_bot * 0.42:.1f} {(y0 + y1) / 2:.1f} {cur_x + w_bot / 2:.1f} {y0:.1f} Z" '
+                f'fill="url(#{grad_id})"/>'
+            )
+            if idx < len(seg_heights) - 1:
+                # Classic double-ridge bamboo node ring
+                nw = w_top * 0.72 + 1.2
+                parts.append(
+                    f'<path d="M {nxt_x - nw:.1f} {nxt_y + 0.9:.1f} Q {nxt_x:.1f} {nxt_y + 2.1:.1f} {nxt_x + nw:.1f} {nxt_y + 0.9:.1f}" '
+                    f'fill="none" stroke="{t["bamboo"]}" stroke-width="1.25" stroke-linecap="round"/>'
+                )
+                parts.append(
+                    f'<path d="M {nxt_x - nw * 0.9:.1f} {nxt_y - 0.8:.1f} Q {nxt_x:.1f} {nxt_y + 0.3:.1f} {nxt_x + nw * 0.9:.1f} {nxt_y - 0.8:.1f}" '
+                    f'fill="none" stroke="{t["bamboo"]}" stroke-width="0.9" stroke-opacity="0.7" stroke-linecap="round"/>'
+                )
+                nodes.append((nxt_x, nxt_y))
+            cur_x, cur_y = nxt_x, nxt_y
+        parts.append("</g>")
+        return "\n".join(parts), nodes
+
+    # Left bamboo grove: main culm + slender background culm + realistic lance-leaf clusters
+    l_main_svg, l_nodes = bamboo_culm(26, 174, -4, [38, 36, 34, 30], 5.6, f"bamboo-grad-{theme_name}", 0.85)
+    l_sub_svg, l_sub_nodes = bamboo_culm(16, 176, -8, [34, 32, 28, 24], 3.4, f"bamboo-grad-{theme_name}", 0.42)
+    l_leaves = [
+        # Upper node twig + 3-leaf cluster pointing right/upward
+        f'<path d="M {l_nodes[2][0] + 2:.1f} {l_nodes[2][1]:.1f} Q {l_nodes[2][0] + 12:.1f} {l_nodes[2][1] - 6:.1f} {l_nodes[2][0] + 20:.1f} {l_nodes[2][1] - 11:.1f}" fill="none" stroke="{t["bamboo"]}" stroke-width="0.9" stroke-opacity="0.7"/>',
+        bamboo_leaf(l_nodes[2][0] + 11, l_nodes[2][1] - 6, -34, 24, 2.7, 0.78),
+        bamboo_leaf(l_nodes[2][0] + 16, l_nodes[2][1] - 9, -12, 28, 2.9, 0.88),
+        bamboo_leaf(l_nodes[2][0] + 18, l_nodes[2][1] - 8, 14, 22, 2.5, 0.65),
+        # Mid node twig + 3-leaf cluster
+        f'<path d="M {l_nodes[1][0] + 2:.1f} {l_nodes[1][1]:.1f} Q {l_nodes[1][0] + 11:.1f} {l_nodes[1][1] - 4:.1f} {l_nodes[1][0] + 18:.1f} {l_nodes[1][1] - 7:.1f}" fill="none" stroke="{t["bamboo"]}" stroke-width="0.85" stroke-opacity="0.65"/>',
+        bamboo_leaf(l_nodes[1][0] + 12, l_nodes[1][1] - 5, -22, 23, 2.6, 0.68),
+        bamboo_leaf(l_nodes[1][0] + 16, l_nodes[1][1] - 6, 6, 26, 2.8, 0.78),
+        bamboo_leaf(l_nodes[1][0] + 14, l_nodes[1][1] - 4, 28, 19, 2.3, 0.52),
+        # Lower node small accent leaves on left
+        bamboo_leaf(l_nodes[0][0] - 2, l_nodes[0][1] - 1, -152, 20, 2.4, 0.55),
+        bamboo_leaf(l_nodes[0][0] - 2, l_nodes[0][1], 164, 17, 2.1, 0.42),
+    ]
+    bamboo_left = f"  <g>\n{l_sub_svg}\n{l_main_svg}\n    " + "\n    ".join(l_leaves) + "\n  </g>"
+
+    # Right bamboo grove: mirrored graceful composition
+    r_main_svg, r_nodes = bamboo_culm(714, 174, 4, [38, 36, 34, 30], 5.6, f"bamboo-grad-{theme_name}", 0.85)
+    r_sub_svg, r_sub_nodes = bamboo_culm(724, 176, 8, [34, 32, 28, 24], 3.4, f"bamboo-grad-{theme_name}", 0.42)
+    r_leaves = [
+        f'<path d="M {r_nodes[2][0] - 2:.1f} {r_nodes[2][1]:.1f} Q {r_nodes[2][0] - 12:.1f} {r_nodes[2][1] - 6:.1f} {r_nodes[2][0] - 20:.1f} {r_nodes[2][1] - 11:.1f}" fill="none" stroke="{t["bamboo"]}" stroke-width="0.9" stroke-opacity="0.7"/>',
+        bamboo_leaf(r_nodes[2][0] - 11, r_nodes[2][1] - 6, -146, 24, 2.7, 0.78),
+        bamboo_leaf(r_nodes[2][0] - 16, r_nodes[2][1] - 9, -168, 28, 2.9, 0.88),
+        bamboo_leaf(r_nodes[2][0] - 18, r_nodes[2][1] - 8, 166, 22, 2.5, 0.65),
+        f'<path d="M {r_nodes[1][0] - 2:.1f} {r_nodes[1][1]:.1f} Q {r_nodes[1][0] - 11:.1f} {r_nodes[1][1] - 4:.1f} {r_nodes[1][0] - 18:.1f} {r_nodes[1][1] - 7:.1f}" fill="none" stroke="{t["bamboo"]}" stroke-width="0.85" stroke-opacity="0.65"/>',
+        bamboo_leaf(r_nodes[1][0] - 12, r_nodes[1][1] - 5, -158, 23, 2.6, 0.68),
+        bamboo_leaf(r_nodes[1][0] - 16, r_nodes[1][1] - 6, 174, 26, 2.8, 0.78),
+        bamboo_leaf(r_nodes[1][0] - 14, r_nodes[1][1] - 4, 152, 19, 2.3, 0.52),
+        bamboo_leaf(r_nodes[0][0] + 2, r_nodes[0][1] - 1, -28, 20, 2.4, 0.55),
+        bamboo_leaf(r_nodes[0][0] + 2, r_nodes[0][1], 16, 17, 2.1, 0.42),
+    ]
+    bamboo_right = f"  <g>\n{r_sub_svg}\n{r_main_svg}\n    " + "\n    ".join(r_leaves) + "\n  </g>"
 
     center_moon = f"""  <g class="float-y">
     <circle class="moon-halo" cx="370" cy="36" r="20" fill="{t['moon_glow']}"/>
@@ -235,6 +303,11 @@ def render_metrics(theme_name: str) -> str:
       <stop offset="0%" stop-color="{t['bamboo']}" stop-opacity="0.08"/>
       <stop offset="50%" stop-color="{t['moon']}" stop-opacity="0.48"/>
       <stop offset="100%" stop-color="{t['bamboo']}" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="bamboo-grad-{theme_name}" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{t['bamboo']}" stop-opacity="0.42"/>
+      <stop offset="45%" stop-color="{t['bamboo']}" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="{t['bamboo']}" stop-opacity="0.35"/>
     </linearGradient>
   </defs>
 
