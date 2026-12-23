@@ -58,3 +58,7 @@
 </picture>
 
 <br clear="both"/>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/views-wing-l-dark.svg"><img height="20" src="assets/views-wing-l-light.svg" alt=""></picture><picture><source media="(prefers-color-scheme: dark)" srcset="https://komarev.com/ghpvc/?username=xnlemon&label=VIEWS&color=f25a6d&style=flat-square"><img height="20" src="https://komarev.com/ghpvc/?username=xnlemon&label=VIEWS&color=d63649&style=flat-square" alt="Profile Views"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/views-wing-r-dark.svg"><img height="20" src="assets/views-wing-r-light.svg" alt=""></picture>
+</p>

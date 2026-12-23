@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="20" viewBox="0 0 96 20" role="presentation">
+  <defs>
+    <linearGradient id="vw-r-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#c98a1e" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="#258f84" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#258f84" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <path d="M 2 4 L 5 4 L 5 16 L 2 16" fill="none" stroke="#d63649" stroke-width="1.1" stroke-opacity="0.72"/>
+  <path d="M 14 5.6 L 15.2 8.8 L 18.4 10 L 15.2 11.2 L 14 14.4 L 12.8 11.2 L 9.6 10 L 12.8 8.8 Z" fill="#c98a1e" fill-opacity="0.92"/>
+  <path d="M 24 10 Q 58 13.5 92 10" fill="none" stroke="url(#vw-r-light)" stroke-width="1.25" stroke-linecap="round"/>
+</svg>
