@@ -452,6 +452,40 @@ def render_writing_header(theme_name: str) -> str:
 """
 
 
+def render_views_wing(theme_name: str, side: str) -> str:
+    """20px-tall Tsukuyomi red-thread & moon/star ornamental wings flanking the live Profile Views badge."""
+    t = THEMES[theme_name]
+    w, h = 96, 20
+    if side == "left":
+        return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="presentation">
+  <defs>
+    <linearGradient id="vw-l-{theme_name}" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{t['thread']}" stop-opacity="0.04"/>
+      <stop offset="70%" stop-color="{t['thread']}" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="{t['moon']}" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+  <path d="M 4 10 Q 38 6.5 72 10" fill="none" stroke="url(#vw-l-{theme_name})" stroke-width="1.25" stroke-linecap="round"/>
+  <circle cx="82" cy="10" r="4.2" fill="{t['moon']}" fill-opacity="0.92"/>
+  <circle cx="79.9" cy="9" r="3.6" fill="{t['node_ring']}"/>
+  <path d="M 94 4 L 91 4 L 91 16 L 94 16" fill="none" stroke="{t['bamboo']}" stroke-width="1.1" stroke-opacity="0.72"/>
+</svg>
+"""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="presentation">
+  <defs>
+    <linearGradient id="vw-r-{theme_name}" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="{t['moon']}" stop-opacity="0.9"/>
+      <stop offset="35%" stop-color="{t['bamboo']}" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="{t['bamboo']}" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <path d="M 2 4 L 5 4 L 5 16 L 2 16" fill="none" stroke="{t['thread']}" stroke-width="1.1" stroke-opacity="0.72"/>
+  <path d="M 14 5.6 L 15.2 8.8 L 18.4 10 L 15.2 11.2 L 14 14.4 L 12.8 11.2 L 9.6 10 L 12.8 8.8 Z" fill="{t['moon']}" fill-opacity="0.92"/>
+  <path d="M 24 10 Q 58 13.5 92 10" fill="none" stroke="url(#vw-r-{theme_name})" stroke-width="1.25" stroke-linecap="round"/>
+</svg>
+"""
+
+
 def render_connect(theme_name: str) -> str:
     t = THEMES[theme_name]
     w, h = 420, 50
@@ -522,6 +556,8 @@ def main():
             f"metrics-{theme}.svg": render_metrics(theme),
             f"writing-header-{theme}.svg": render_writing_header(theme),
             f"connect-{theme}.svg": render_connect(theme),
+            f"views-wing-l-{theme}.svg": render_views_wing(theme, "left"),
+            f"views-wing-r-{theme}.svg": render_views_wing(theme, "right"),
         }
         for slug, title, badge, desc, phase in PROJECTS:
             files[f"card-{slug}-{theme}.svg"] = render_project_track(theme, title, badge, desc, phase)
