@@ -1,0 +1,12 @@
+{
+  "year": 2026,
+  "commits": 722,
+  "pull_requests": 446,
+  "reviews": 90,
+  "merged": {
+    "pixiu": 19,
+    "dubbo": 10,
+    "powercontext": 11,
+    "trpc": 3
+  }
+}

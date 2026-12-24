@@ -16,19 +16,19 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2026 Orbit — 711 commits, 432 pull requests, 90 PR reviews, 40 upstream merged PRs">
+    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2026 Orbit — 722 commits, 446 public pull requests, 90 PR reviews, 43 upstream merged PRs">
   </picture>
 </p>
 
 <br/>
 
 <p align="center">
-  <a href="https://github.com/apache/dubbo-go-pixiu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pixiu-dark.svg"><img width="340" src="assets/card-pixiu-light.svg" alt="Apache Dubbo-Go-Pixiu — 21 merged"></picture></a>
-  <a href="https://github.com/apache/dubbo-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dubbo-dark.svg"><img width="340" src="assets/card-dubbo-light.svg" alt="Apache Dubbo-Go — 11 merged"></picture></a>
+  <a href="https://github.com/apache/dubbo-go-pixiu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pixiu-dark.svg"><img width="340" src="assets/card-pixiu-light.svg" alt="Apache Dubbo-Go-Pixiu — 19 merged"></picture></a>
+  <a href="https://github.com/apache/dubbo-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dubbo-dark.svg"><img width="340" src="assets/card-dubbo-light.svg" alt="Apache Dubbo-Go — 10 merged"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/oceanbase/powercontext"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-powercontext-dark.svg"><img width="340" src="assets/card-powercontext-light.svg" alt="OceanBase PowerContext — 5 merged"></picture></a>
+  <a href="https://github.com/oceanbase/powercontext"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-powercontext-dark.svg"><img width="340" src="assets/card-powercontext-light.svg" alt="OceanBase PowerContext — 11 merged"></picture></a>
   <a href="https://github.com/trpc-group/trpc-agent-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trpc-dark.svg"><img width="340" src="assets/card-trpc-light.svg" alt="tRPC-Agent-Go — 3 merged"></picture></a>
 </p>
 

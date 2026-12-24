@@ -7,6 +7,9 @@ import base64
 import json
 import os
 import re
+import subprocess
+from datetime import datetime, timezone
+from pathlib import Path
 import urllib.request
 from xml.sax.saxutils import escape
 
@@ -56,19 +59,47 @@ THEMES = {
     },
 }
 
-METRICS = [
-    ("711", "Commits", "12-month orbit"),
-    ("432", "Pull Requests", "authored"),
-    ("90", "PR Reviews", "code reviews"),
-    ("40", "Upstream Merged", "Apache · OB · tRPC"),
-]
+ROOT = Path(__file__).resolve().parents[1]
+STATS = ROOT / "scripts" / "github_stats.json"
+
+
+def fetch_stats():
+    # Use public search for lifetime PR counts, including PRs to other owners.
+    def count(filters):
+        query = f"is:pr is:public author:XnLemon {filters}"
+        result = json.loads(subprocess.check_output([
+            "gh", "api", "-X", "GET", "search/issues", "-f", f"q={query}", "-f", "per_page=1",
+        ]))
+        if result["incomplete_results"]:
+            raise RuntimeError(f"Incomplete GitHub search for {filters}")
+        return result["total_count"]
+
+    query = """{user(login:"XnLemon"){contributionsCollection{
+        totalCommitContributions totalPullRequestReviewContributions
+    }}}"""
+    data = json.loads(subprocess.check_output(["gh", "api", "graphql", "-f", f"query={query}"]))
+    contributions = data["data"]["user"]["contributionsCollection"]
+    return {
+        "year": datetime.now(timezone.utc).year,
+        "commits": contributions["totalCommitContributions"],
+        "pull_requests": count(""),
+        "reviews": contributions["totalPullRequestReviewContributions"],
+        "merged": {slug: count(f"is:merged repo:{repo}") for slug, _, repo, _, _ in PROJECTS},
+    }
+
+
+def metrics_label(stats):
+    return (f"Tsukuyomi {stats['year']} Orbit — {stats['commits']} commits, "
+            f"{stats['pull_requests']} public pull requests, {stats['reviews']} PR reviews, "
+            f"{sum(stats['merged'].values())} upstream merged PRs")
+
 
 # phase: 1=waxing crescent, 2=first quarter, 3=waxing gibbous, 4=full moon
 PROJECTS = [
-    ("pixiu", "Apache Dubbo-Go-Pixiu", "21 merged", "Admin v2 React UI · MCP SSE · gRPC/HTTP proxy", 1),
-    ("dubbo", "Apache Dubbo-Go", "11 merged", "Scoped extension API · RPC reliability · Metadata", 2),
-    ("powercontext", "OceanBase PowerContext", "5 merged", "OpenClaw memory · Claude Code · Workflows", 3),
-    ("trpc", "tRPC-Agent-Go", "3 merged", "A2A identity coordination · Task cancellation", 4),
+    ("pixiu", "Apache Dubbo-Go-Pixiu", "apache/dubbo-go-pixiu", "Admin v2 React UI · MCP SSE · gRPC/HTTP proxy", 1),
+    ("dubbo", "Apache Dubbo-Go", "apache/dubbo-go", "Scoped extension API · RPC reliability · Metadata", 2),
+    ("powercontext", "OceanBase PowerContext", "oceanbase/powercontext", "OpenClaw memory · Claude Code · Workflows", 3),
+    ("trpc", "tRPC-Agent-Go", "trpc-group/trpc-agent-go", "A2A identity coordination · Task cancellation", 4),
 ]
 
 DEFAULT_BLOGS = [
@@ -219,7 +250,13 @@ def render_hero(theme_name: str, avatar_b64: str) -> str:
 """
 
 
-def render_metrics(theme_name: str) -> str:
+def render_metrics(theme_name: str, stats: dict) -> str:
+    metrics = [
+        (stats["commits"], "Commits", "12-month orbit"),
+        (stats["pull_requests"], "Pull Requests", "public · all time"),
+        (stats["reviews"], "PR Reviews", "12-month orbit"),
+        (sum(stats["merged"].values()), "Upstream Merged", "Apache · OB · tRPC"),
+    ]
     t = THEMES[theme_name]
     w, h = 740, 198
     xs = [108, 282, 458, 632]
@@ -236,7 +273,7 @@ def render_metrics(theme_name: str) -> str:
     orbit_arc_2 = "M 76 118 Q 370 50 664 118"
 
     nodes_svg = []
-    for i, (val, label, sub) in enumerate(METRICS):
+    for i, (val, label, sub) in enumerate(metrics):
         x, y = xs[i], ys[i]
         nodes_svg.append(
             f"""  <g>
@@ -339,7 +376,7 @@ def render_metrics(theme_name: str) -> str:
     <circle class="star-b" cx="676" cy="50" r="1.4" fill="{t['thread']}"/>
   </g>"""
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="Tsukuyomi 2026 Orbit — 711 commits, 432 pull requests, 90 PR reviews, 40 upstream merged PRs">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{metrics_label(stats)}">
 {ANIM_CSS}
   <defs>
     <linearGradient id="thread-{theme_name}" x1="0" y1="0" x2="1" y2="0">
@@ -365,7 +402,7 @@ def render_metrics(theme_name: str) -> str:
   <path d="M 10 172 L 10 186 L 24 186" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
   <path d="M 730 172 L 730 186 L 716 186" fill="none" stroke="{t['border']}" stroke-width="1.2"/>
 
-  <text x="36" y="25" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="{t['eyebrow']}">TSUKUYOMI · 2026</text>
+  <text x="36" y="25" font-family="{FONT_MONO}" font-size="9.5" font-weight="600" letter-spacing="1.8" fill="{t['eyebrow']}">TSUKUYOMI · {stats['year']}</text>
   <text x="704" y="25" text-anchor="end" font-family="{FONT_MONO}" font-size="9.5" letter-spacing="1.2" fill="{t['eyebrow']}">☾ ORBITAL LOG</text>
 
 {center_moon}
@@ -536,11 +573,36 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--sync-blog", action="store_true", help="Fetch latest 3 posts from xnlemon.top")
     parser.add_argument("--blog-js", default=None, help="Optional local content.js path")
+    parser.add_argument("--sync-stats", action="store_true", help="Refresh GitHub statistics only")
     args = parser.parse_args()
 
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     assets_dir = os.path.join(root, "assets")
     os.makedirs(assets_dir, exist_ok=True)
+
+    stats = fetch_stats() if args.sync_stats else json.loads(STATS.read_text(encoding="utf-8"))
+    readme = ROOT / "README.md"
+    content = readme.read_text(encoding="utf-8")
+    labels = {"metrics": metrics_label(stats)}
+    for theme in ("light", "dark"):
+        cards = {"metrics": render_metrics(theme, stats)}
+        for slug, title, _, desc, phase in PROJECTS:
+            badge = f"{stats['merged'][slug]} merged"
+            cards[f"card-{slug}"] = render_project_track(theme, title, badge, desc, phase)
+            labels[f"card-{slug}"] = f"{title} — {badge}"
+        for name, svg in cards.items():
+            (ROOT / "assets" / f"{name}-{theme}.svg").write_text(svg, encoding="utf-8")
+
+    for name, label in labels.items():
+        pattern = rf'(<img [^>]*src="assets/{name}-light.svg" alt=")[^"]*"'
+        content, matches = re.subn(pattern, lambda m: m[1] + escape(label) + '"', content)
+        if matches != 1:
+            raise ValueError(f"Expected one README image for {name}")
+    readme.write_text(content, encoding="utf-8")
+    if args.sync_stats:
+        STATS.write_text(json.dumps(stats, indent=2) + "\n", encoding="utf-8")
+        print(metrics_label(stats))
+        return
 
     if args.sync_blog or args.blog_js:
         blogs = fetch_latest_blogs(limit=3, local_js=args.blog_js)
@@ -553,14 +615,11 @@ def main():
     for theme in ("light", "dark"):
         files = {
             f"hero-{theme}.svg": render_hero(theme, avatar_b64),
-            f"metrics-{theme}.svg": render_metrics(theme),
             f"writing-header-{theme}.svg": render_writing_header(theme),
             f"connect-{theme}.svg": render_connect(theme),
             f"views-wing-l-{theme}.svg": render_views_wing(theme, "left"),
             f"views-wing-r-{theme}.svg": render_views_wing(theme, "right"),
         }
-        for slug, title, badge, desc, phase in PROJECTS:
-            files[f"card-{slug}-{theme}.svg"] = render_project_track(theme, title, badge, desc, phase)
         for i, post in enumerate(blogs, 1):
             files[f"blog-{i}-{theme}.svg"] = render_blog_strip(theme, post, f"0{i}")
 
