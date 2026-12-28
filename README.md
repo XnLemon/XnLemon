@@ -16,7 +16,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2026 Orbit — 723 commits, 447 public pull requests, 96 PR reviews, 44 upstream merged PRs">
+    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2026 Orbit — 730 commits, 447 public pull requests, 96 PR reviews, 45 upstream merged PRs">
   </picture>
 </p>
 
@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/oceanbase/powercontext"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-powercontext-dark.svg"><img width="340" src="assets/card-powercontext-light.svg" alt="OceanBase PowerContext — 12 merged"></picture></a>
+  <a href="https://github.com/oceanbase/powercontext"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-powercontext-dark.svg"><img width="340" src="assets/card-powercontext-light.svg" alt="OceanBase PowerContext — 13 merged"></picture></a>
   <a href="https://github.com/trpc-group/trpc-agent-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-trpc-dark.svg"><img width="340" src="assets/card-trpc-light.svg" alt="tRPC-Agent-Go — 3 merged"></picture></a>
 </p>
 
