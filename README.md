@@ -45,11 +45,11 @@
 </picture>
 
 <!-- BLOG:START -->
-<a href="https://xnlemon.top/#post/letter-to-xianing-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-1-dark.svg"><img width="420" src="assets/blog-1-light.svg" alt="给夏柠的信，写在 2026 年末"></picture></a>
+<a href="https://xnlemon.top/#post/to-my-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-1-dark.svg"><img width="420" src="assets/blog-1-light.svg" alt="致我的2026"></picture></a>
 
-<a href="https://xnlemon.top/#post/feat-dubbo-go-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-2-dark.svg"><img width="420" src="assets/blog-2-light.svg" alt="Dubbo-go - 统一 Extension Feat"></picture></a>
+<a href="https://xnlemon.top/#post/letter-to-xianing-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-2-dark.svg"><img width="420" src="assets/blog-2-light.svg" alt="给夏柠的信，写在 2026 年末"></picture></a>
 
-<a href="https://xnlemon.top/#post/powercontext-openclaw"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-3-dark.svg"><img width="420" src="assets/blog-3-light.svg" alt="OpenClaw 接入 PowerContext：让常驻 Agent 记住上下文，也能把工作交下去"></picture></a>
+<a href="https://xnlemon.top/#post/feat-dubbo-go-extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/blog-3-dark.svg"><img width="420" src="assets/blog-3-light.svg" alt="Dubbo-go - 统一 Extension Feat"></picture></a>
 <!-- BLOG:END -->
 
 <picture>
