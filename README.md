@@ -16,14 +16,14 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2026 Orbit — 797 commits, 448 public pull requests, 96 PR reviews, 50 upstream merged PRs">
+    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2027 Orbit — 798 commits, 448 public pull requests, 96 PR reviews, 51 upstream merged PRs">
   </picture>
 </p>
 
 <br/>
 
 <p align="center">
-  <a href="https://github.com/apache/dubbo-go-pixiu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pixiu-dark.svg"><img width="340" src="assets/card-pixiu-light.svg" alt="Apache Dubbo-Go-Pixiu — 19 merged"></picture></a>
+  <a href="https://github.com/apache/dubbo-go-pixiu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-pixiu-dark.svg"><img width="340" src="assets/card-pixiu-light.svg" alt="Apache Dubbo-Go-Pixiu — 20 merged"></picture></a>
   <a href="https://github.com/apache/dubbo-go"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-dubbo-dark.svg"><img width="340" src="assets/card-dubbo-light.svg" alt="Apache Dubbo-Go — 10 merged"></picture></a>
 </p>
 
