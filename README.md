@@ -16,7 +16,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/metrics-dark.svg">
-    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2027 Orbit — 798 commits, 448 public pull requests, 96 PR reviews, 51 upstream merged PRs">
+    <img width="740" src="assets/metrics-light.svg" alt="Tsukuyomi 2027 Orbit — 800 commits, 453 public pull requests, 97 PR reviews, 51 upstream merged PRs">
   </picture>
 </p>
 
